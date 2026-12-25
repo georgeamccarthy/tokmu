@@ -1,0 +1,68 @@
+# TokMu Demo — Midnight Drift (8 bars, ~180 tokens total)
+@116
+swing 0.14
+
+# Bar 1 — Warm intro, filter slowly opening
+K: x...o...x...o...
+H: ..o...o...o...O.
+B: D2 - . D2 . . F2 . A1 - . . G2 . F2 . [cut:0.35->0.55]
+C: Dm9 - - - - - - - Am7 - - - - - - - [cut:0.25->0.55 rev:0.65]
+
+---
+# Bar 2 — Snare enters, chords swell
+K: x...o..gx...o...
+S: ....x.......x...
+H: o.o.o.o.o.o.o.O.
+B: Bb1 - . Bb1 . . C2 . G1 - . . A1 . C2 . [cut:0.45->0.65]
+C: Bbmaj7 - - - - - - - Gm9 - - - A7 - - - [cut:0.45->0.72 rev:0.65]
+
+---
+# Bar 3 — Lead melody drops in with ping-pong delay
+K: x...o..gx...o...
+S: ....x.......x..g
+H: x.o.o.o.x.o.o.O.
+B: D2 - . D2 . F2 . . A1 - . A1 G2 . F2 . [cut:0.65]
+C: Dm9 - - - - - - - Am7 - - - - - - - [cut:0.68 rev:0.6]
+L: A4 . F4 . D4 - . E4 F4 . A4 . C5 - . . [cut:0.75 del:0.55]
+
+---
+# Bar 4 — Answering phrase
+K: x...o..gx..oo...
+S: ....x.......c...
+H: x.o.o.o.x.o.O.o.
+B: Bb1 - . Bb1 . C2 . . G1 - . G1 A1 . C2 . [cut:0.65->0.8]
+C: Bbmaj7 - - - - - - - Gm9 - - - A7 - - - [cut:0.7->0.82 rev:0.6]
+L: D5 . C5 . A4 - . G4 F4 . G4 . E4 - . . [cut:0.8 del:0.6]
+
+---
+# Bar 5 — Peak energy, higher octave motif
+K: x..xo..gx..xo...
+S: ....x.......x...
+H: x.o.x.o.x.o.x.O.
+B: D2 . D3 D2 . F2 . A2 A1 . A2 A1 G2 . F2 . [cut:0.78]
+C: Dm9 - - - - - - - Fmaj7 - - - - - - - [cut:0.82 rev:0.65]
+L: F5 . E5 . D5 . C5 . A4 - . C5 D5 - . . [cut:0.88 del:0.6]
+
+---
+# Bar 6 — Lift and tension
+K: x..xo..gx..xo..g
+S: ....x.......c..g
+H: x.o.x.o.x.o.O.o.
+B: Bb1 . Bb2 Bb1 . C2 . . G1 . G2 G1 A1 . C2 . [cut:0.8->0.92]
+C: Bbmaj7 - - - - - - - Gm9 - - - A7 - - - [cut:0.82->0.92 rev:0.7]
+L: G5 . F5 . D5 . C5 . D5 . C5 . A4 . G4 . [cut:0.92 del:0.65]
+
+---
+# Bar 7 — Pull back, atmospheric
+K: x.......x.......
+H: ..o...o...o...O.
+B: D2 - - - . . F2 . A1 - - - . . G2 . [cut:0.55->0.35]
+C: Dm9 - - - - - - - Am7 - - - - - - - [cut:0.65->0.35 rev:0.8]
+L: A4 - . . F4 - . . E4 - . . D4 - . . [cut:0.6->0.35 del:0.75]
+
+---
+# Bar 8 — Resolve and fade
+K: x...............
+B: D2 - - - - - - - - - - - - - - - [cut:0.35->0.18]
+C: Dm9 - - - - - - - - - - - - - - - [cut:0.45->0.15 rev:0.85]
+L: A4 - - - . . . . . . . . . . . . [cut:0.4->0.2 del:0.8]

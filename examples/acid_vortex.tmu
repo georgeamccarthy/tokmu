@@ -1,0 +1,257 @@
+# ACID VORTEX — 138 BPM Heavy Trippy Warehouse Acid Techno (F Phrygian)
+@138
+swing 0.05
+
+# === PHASE 1: WAREHOUSE RUMBLE & CREEPING 303 (Bars 1-4) ===
+# Bar 1
+K: x...x...x...x... [drive:2.8 vol:1.05]
+H: ..o...o...o...o. [vol:0.5]
+C: Fm - . . . . . . . . . . . . . . [cut:0.22 rev:0.92 vol:0.75]
+A: F1 . F1 . Gb1 . F1 . F2~ . F1 . C2 . Gb1 . [cut:0.15->0.26 res:4.5->5.5 drive:1.8 del:0.55 rev:0.5]
+
+---
+# Bar 2
+K: x...x...x...x... [drive:2.8 vol:1.05]
+H: ..o...O...o...O. [vol:0.6]
+A: F1 . F2! . Gb1 . F1~ F2 . F1 . B1! . Gb1 . F1 [cut:0.26->0.36 res:5.5->6.2 drive:2.0 del:0.6 rev:0.55]
+
+---
+# Bar 3
+K: x...x...x...x..g [drive:3.0 vol:1.08]
+H: o.o.o.O.o.o.o.O. [vol:0.7]
+C: Gbmaj7 - . . . . . . . . . . . . . . [cut:0.28 rev:0.92 vol:0.75]
+A: F1 . F1~ F2! Gb1 . F1 . F2~ F3! . F2 C2 . Gb1 . [cut:0.36->0.48 res:6.2->7.0 drive:2.3 del:0.65 rev:0.55]
+
+---
+# Bar 4
+K: x...x...x...x.x. [drive:3.0 vol:1.08]
+S: ....c.......c..g [vol:0.85]
+H: x.o.x.O.x.o.x.O. [vol:0.8]
+A: F1 . F2!~ F3 . Gb2! F2 . B1~ C2! . F2 Gb2! . F2 C2 [cut:0.48->0.62 res:7.0->7.8 drive:2.6 del:0.7 rev:0.6]
+
+---
+# === PHASE 2: HYPNOTIC POLYRHYTHMIC ACID (Bars 5-12) ===
+# Bar 5
+K: x...x...x...x... [drive:3.2 vol:1.1]
+S: ....c.......c... [vol:0.9]
+H: x.O.x.O.x.O.x.O. [vol:0.9]
+A: F1! . F2~ F3! Gb1 . F2! . F1 . B2!~ C3 . Gb2! F1 . [cut:0.52->0.66 res:7.2 drive:2.8 del:0.65 rev:0.5]
+L: . . C5 . . . . Gb5 . . . . B4 . . . [cut:0.65 del:0.85 vol:0.65]
+
+---
+# Bar 6
+K: x...x...x...x..g [drive:3.2 vol:1.1]
+S: ....c.......c..g [vol:0.9]
+H: x.O.x.O.x.O.x.O. [vol:0.9]
+A: F1 . F2! . Gb2~ F2 . C2! F1~ F2! . Gb2! F3! . C2 . [cut:0.66->0.55 res:7.5 drive:2.8 del:0.7 rev:0.55]
+L: . . . F5 . . . . E5 . . . . C5 . . [cut:0.7 del:0.85 vol:0.68]
+
+---
+# Bar 7
+K: x...x...x...x... [drive:3.2 vol:1.1]
+S: ....c.......c... [vol:0.9]
+H: x.O.x.O.x.O.x.O. [vol:0.92]
+C: Fm - . . . . . . . . Gb5 - . . . . [cut:0.35->0.55 rev:0.9 vol:0.75]
+A: F1! . F2~ F3! Gb1 . F2! . B1~ B2! . C3! Gb2 . F2 . [cut:0.55->0.74 res:7.5->8.2 drive:3.0 del:0.7 rev:0.55]
+L: . C5 . . . . Gb5 . . . . F5 . . . . [cut:0.75 del:0.88 vol:0.7]
+
+---
+# Bar 8
+K: x...x...x..xx... [drive:3.2 vol:1.1]
+S: ....c.......c.oo [vol:0.95]
+H: x.O.x.O.x.O.O.O. [vol:0.95]
+A: F1 . F3!~ F2 Gb2!~ C3 . F2! F3!~ Gb3! . F3 C3! . Gb2 F2 [cut:0.74->0.86 res:8.2->8.8 drive:3.3 del:0.75 rev:0.6]
+L: . . B5 . . . . Gb5 . . . . C5 . . . [cut:0.82 del:0.88 vol:0.72]
+
+---
+# Bar 9 — Deep dubby acid twist
+K: x...x...x...x... [drive:3.3 vol:1.12]
+S: ....x.......c... [vol:0.95]
+H: x.O.x.O.x.O.x.O. [vol:0.95]
+B: F1 - . . F1 - . . Gb1 - . . F1 - . . [cut:0.35 vol:0.85]
+A: F2! . Gb2~ F2 . C3! . F2! B2~ C3! . Gb3! F3 . C3 . [cut:0.45->0.68 res:7.8 drive:3.1 del:0.72 rev:0.55]
+L: F5 . . . . Gb5 . . . . C5 . . . . B4 [cut:0.72 del:0.9 vol:0.7]
+
+---
+# Bar 10
+K: x...x...x...x..g [drive:3.3 vol:1.12]
+S: ....x.......c..g [vol:0.95]
+H: x.O.x.O.x.O.x.O. [vol:0.95]
+B: F1 - . . F1 - . . B1 - . . C2 - . . [cut:0.38 vol:0.85]
+A: F1!~ F2 . Gb2! F3! . F2 . C2~ C3! . Gb2! F2~ F3! . C2 [cut:0.68->0.82 res:8.0 drive:3.2 del:0.75 rev:0.6]
+L: . . . Gb5 . . . . F5 . . . . Db5 . . [cut:0.78 del:0.9 vol:0.72]
+
+---
+# Bar 11
+K: x...x...x...x... [drive:3.4 vol:1.12]
+S: ....x.......c... [vol:0.95]
+H: x.O.x.O.x.O.x.O. [vol:0.95]
+B: F1 - . . F1 - . . Gb1 - . . E1 - . . [cut:0.42 vol:0.88]
+A: F2!~ F3! . Gb3! F2 . B2!~ C3! . F3! Gb3!~ F3 . C3! Gb2 . [cut:0.78->0.9 res:8.2->8.8 drive:3.4 del:0.78 rev:0.6]
+L: C6 . . . . B5 . . . . Gb5 . . . . F5 [cut:0.85 del:0.9 vol:0.72]
+
+---
+# Bar 12
+K: x...x...x..xx..g [drive:3.4 vol:1.12]
+S: ....x.......c.xx [vol:1.0]
+H: x.O.x.O.x.O.O.O. [vol:0.95]
+B: F1 - . . Gb1 - . . B1 - . . C2 - . . [cut:0.45->0.6 vol:0.9]
+A: F3!~ F2 . Gb2! C3!~ Gb3! . F3! F4!~ F3 . C3! Gb2!~ F2 . C2 [cut:0.88->0.65 res:8.8->7.5 drive:3.5 del:0.8 rev:0.65]
+
+---
+# === PHASE 3: SCREAMING ACID RISER / BUILD (Bars 13-16) ===
+# Bar 13 — Kick halves, tension rises
+K: x.......x....... [drive:3.0 vol:1.0]
+H: ..o...o...o...o. [vol:0.7]
+C: Fm - - - - - - - Gbdim7 - - - - - - - [cut:0.3->0.55 rev:0.92 vol:0.8]
+A: F2! F2~ Gb2! F2 C3! F2~ Gb2! F2 F3! F2~ Gb2! F2 B2! C3~ Gb3! F3 [cut:0.35->0.55 res:7.0->8.0 drive:2.8 del:0.75 rev:0.7]
+
+---
+# Bar 14
+K: x...x...x...x... [drive:3.2 vol:1.05]
+S: ........c....... [vol:0.9]
+H: o.o.o.o.o.o.o.o. [vol:0.8]
+C: Fm - - - - - - - Bdim7 - - - - - - - [cut:0.55->0.75 rev:0.92 vol:0.85]
+A: F2! F3~ Gb3! F2 C3! F3~ Gb3! F2 F3! F4~ Gb3! F3 B2! C3~ Gb3! F3 [cut:0.55->0.78 res:8.0->9.0 drive:3.4 del:0.8 rev:0.75]
+
+---
+# Bar 15
+K: x...x...x.x.x.x. [drive:3.5 vol:1.1]
+S: ....c...c.c.c.c. [vol:0.95]
+H: x.x.x.x.x.x.x.x. [vol:0.9]
+A: F3! Gb3! F3! C3! F3! Gb3! F3! F4! Gb3! F3! C3! B2! F3! Gb3! F4! F3! [cut:0.78->0.94 res:9.0->9.8 drive:4.0 del:0.85 rev:0.75]
+
+---
+# Bar 16 — Snare/acid overload into drop!
+K: x.x.x.x.x.x..... [drive:3.8 vol:1.15]
+S: x.x.x.x.xxxxxxxx [vol:1.05]
+A: F3!~ F4! Gb4! F4! F3!~ F4! Gb4! F4! F4! . . . . . . . [cut:0.94->1.0 res:9.8 drive:4.5 del:0.9 rev:0.85]
+
+---
+# === PHASE 4: MAXIMUM HEAVY ACID DROP (Bars 17-24) ===
+# Bar 17
+K: x...x...x...x... [drive:3.8 vol:1.18]
+S: ....c.......c... [vol:1.05]
+H: x.O.x.O.x.O.x.O. [vol:1.0]
+B: F1 - . . F1 - . . Gb1 - . . F1 - . . [cut:0.55 vol:0.95]
+A: F1! . F3!~ F2 Gb2! . F1!~ F2! C3! . Gb2!~ F2 . F3! Gb3! . [cut:0.65->0.88 res:8.5 drive:3.8 del:0.7 rev:0.5]
+L: F5 . . . . Gb5 . . . . B5 . . . . C6 [cut:0.88 del:0.85 vol:0.72]
+
+---
+# Bar 18
+K: x...x...x...x..g [drive:3.8 vol:1.18]
+S: ....c.......c..g [vol:1.05]
+H: x.O.x.O.x.O.x.O. [vol:1.0]
+B: F1 - . . F1 - . . B1 - . . C2 - . . [cut:0.58 vol:0.95]
+A: F1!~ F2! . Gb2! F3!~ F4! . F3 C3!~ Gb2! . F2! B1!~ B2! . C3! [cut:0.88->0.72 res:8.8 drive:4.0 del:0.75 rev:0.55]
+L: . . Gb5 . . . . F5 . . . . C5 . . . [cut:0.9 del:0.85 vol:0.72]
+
+---
+# Bar 19
+K: x...x...x...x... [drive:3.8 vol:1.18]
+S: ....c.......c... [vol:1.05]
+H: x.O.x.O.x.O.x.O. [vol:1.0]
+C: Fm - . . . . . . . . Gbmaj7 - . . . . [cut:0.55 rev:0.88 vol:0.8]
+B: F1 - . . F1 - . . Gb1 - . . E1 - . . [cut:0.6 vol:0.95]
+A: F2! . F3!~ Gb3! F2! . C3!~ F3! Gb2! . F1!~ F2! B2!~ C3! . Gb3! [cut:0.72->0.94 res:8.8->9.4 drive:4.0 del:0.75 rev:0.55]
+
+---
+# Bar 20
+K: x...x...x..xx... [drive:3.8 vol:1.18]
+S: ....c.......c.xx [vol:1.08]
+H: x.O.x.O.x.O.O.O. [vol:1.0]
+B: F1 - . . Gb1 - . . B1 - . . C2 - . . [cut:0.62 vol:0.95]
+A: F3!~ F4! . Gb4! F3! . C3!~ Gb3! F3!~ F2! . C2! Gb2!~ F2! . F1! [cut:0.94->0.78 res:9.4->8.5 drive:4.2 del:0.8 rev:0.6]
+
+---
+# Bar 21 — Relentless mutated acid line
+K: x...x...x...x... [drive:3.8 vol:1.18]
+S: ....x.......c... [vol:1.05]
+H: x.O.x.O.x.O.x.O. [vol:1.0]
+B: F1 - . . F1 - . . Gb1 - . . F1 - . . [cut:0.58 vol:0.95]
+A: F1! F2~ F3! . Gb2! F2 . B2! C3~ Gb3! . F3! C3! Gb2~ F2! . [cut:0.7->0.92 res:8.6 drive:4.0 del:0.75 rev:0.55]
+L: C6 . . . . Gb5 . . . . F5 . . . . B5 [cut:0.92 del:0.88 vol:0.75]
+
+---
+# Bar 22
+K: x...x...x...x..g [drive:3.8 vol:1.18]
+S: ....x.......c..g [vol:1.05]
+H: x.O.x.O.x.O.x.O. [vol:1.0]
+B: F1 - . . F1 - . . B1 - . . C2 - . . [cut:0.6 vol:0.95]
+A: F2!~ F3! Gb3! . F2! C3!~ F3! . Gb3! F4!~ F3! . C3! B2!~ C3! Gb2! [cut:0.92->0.8 res:9.0 drive:4.2 del:0.78 rev:0.55]
+L: . . F5 . . . . E5 . . . . C5 . . . [cut:0.9 del:0.88 vol:0.75]
+
+---
+# Bar 23
+K: x...x...x...x... [drive:3.8 vol:1.18]
+S: ....x.......c... [vol:1.05]
+H: x.O.x.O.x.O.x.O. [vol:1.0]
+C: Fm - . . . . . . . . Bdim7 - . . . . [cut:0.6 rev:0.9 vol:0.82]
+B: F1 - . . F1 - . . Gb1 - . . E1 - . . [cut:0.62 vol:0.95]
+A: F1!~ F3! . Gb3! F4!~ F3! . C3! Gb2!~ F2! . B2! C3!~ Gb3! . F3! [cut:0.8->0.96 res:9.0->9.6 drive:4.2 del:0.8 rev:0.6]
+
+---
+# Bar 24
+K: x...x...x..xx... [drive:3.8 vol:1.18]
+S: ....x.......c... [vol:1.05]
+H: x.O.x.O.x.O.O... [vol:0.95]
+B: F1 - . . Gb1 - . . . . . . . . . . [cut:0.5->0.25 vol:0.9]
+A: F3!~ F2! . Gb2! F1! . . . . . . . . . . . [cut:0.9->0.35 res:9.2->6.5 drive:3.8 del:0.9 rev:0.85]
+
+---
+# === PHASE 5: PSYCHEDELIC DUB VORTEX (Bars 25-28) ===
+# Bar 25 — Kick disappears, pure trippy echoes
+C: Fm9 - - - - - - - - - - - - - - - [cut:0.25->0.48 rev:0.95 vol:0.85]
+A: F2~ . . Gb2! . . C3~ . . F3! . . Gb2 . . . [cut:0.35->0.58 res:7.8 drive:2.5 del:0.92 rev:0.85]
+L: C6 . . . . . Gb5 . . . . . F5 . . . [cut:0.65 del:0.95 vol:0.78]
+
+---
+# Bar 26
+C: Gbmaj7 - - - - - - - - - - - - - - - [cut:0.48->0.68 rev:0.95 vol:0.88]
+A: F2!~ F3 . . Gb3! . . C3~ . . B2! . . Gb2~ F2 . [cut:0.58->0.78 res:8.4 drive:3.0 del:0.92 rev:0.85]
+L: . . B5 . . . . . C6 . . . . . Gb5 . [cut:0.78 del:0.95 vol:0.8]
+
+---
+# Bar 27 — Warehouse kick slams back in!
+K: x...x...x...x... [drive:3.6 vol:1.15]
+H: ..O...O...O...O. [vol:0.85]
+A: F1! . F2~ F3! Gb2! . C3! . F1!~ F2! . Gb3! F3! . C3! . [cut:0.72->0.88 res:8.8 drive:3.6 del:0.85 rev:0.7]
+L: F5 . . . . Gb5 . . . . C6 . . . . . [cut:0.85 del:0.9 vol:0.78]
+
+---
+# Bar 28 — Final fill
+K: x...x...x.x.x.x. [drive:3.8 vol:1.18]
+S: ....c...c.c.xxxx [vol:1.05]
+H: x.O.x.O.x.O.O.O. [vol:0.95]
+A: F2!~ F3! Gb3! F4! F3! C3! Gb2! F2! F3! Gb3! F4!~ F3! C3! Gb2! F2! F1! [cut:0.88->0.98 res:9.2 drive:4.2 del:0.85 rev:0.75]
+
+---
+# === PHASE 6: PEAK OVERLOAD & DARK DESCENT (Bars 29-32) ===
+# Bar 29
+K: x...x...x...x... [drive:4.0 vol:1.2]
+S: ....c.......c... [vol:1.08]
+H: x.O.x.O.x.O.x.O. [vol:1.0]
+B: F1 - . . F1 - . . Gb1 - . . F1 - . . [cut:0.65 vol:0.95]
+A: F1! . F3!~ F4! Gb3! . F2!~ C3! F1! . F3!~ Gb3! F4! . C3! Gb2! [cut:0.92 res:9.2 drive:4.2 del:0.8 rev:0.65]
+L: F5 . . . . Gb5 . . . . B5 . . . . C6 [cut:0.92 del:0.9 vol:0.75]
+
+---
+# Bar 30
+K: x...x...x...x... [drive:3.6 vol:1.15]
+S: ....c.......c... [vol:1.0]
+H: x.O.x.O.x.O.x.O. [vol:0.95]
+B: F1 - . . F1 - . . Gb1 - . . E1 - . . [cut:0.55->0.35 vol:0.9]
+A: F2!~ F3 . Gb2! F2 . C2~ F2 . Gb2! F1 . C2 . Gb1 . [cut:0.85->0.48 res:8.8->7.0 drive:3.6 del:0.85 rev:0.75]
+
+---
+# Bar 31 — Filter slamming shut
+K: x...x...x...x... [drive:3.0 vol:1.0]
+H: ..o...o...o...o. [vol:0.6]
+C: Fm - - - - - - - - - - - - - - - [cut:0.45->0.18 rev:0.95 vol:0.8]
+A: F1 . F1 . Gb1 . F1 . F2~ . F1 . C2 . Gb1 . [cut:0.48->0.18 res:7.0->4.5 drive:2.5 del:0.9 rev:0.85]
+
+---
+# Bar 32 — Dark sub rumble fade
+K: x............... [drive:3.2 vol:1.05]
+C: Fm - - - - - - - - - - - - - - - [cut:0.18->0.08 rev:0.95 vol:0.75]
+A: F1 - - - . . . . . . . . . . . . [cut:0.18->0.08 res:4.0 drive:2.0 del:0.92 rev:0.9]

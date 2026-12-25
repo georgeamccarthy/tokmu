@@ -1,0 +1,153 @@
+# CHIMERA — 100% Custom @def Instruments (Zero Hardcoded Synths)
+# Koto plucks + Vocal Formant Choir + Warehouse Subkick + 303 Acid + FM Glass Bells
+@132
+swing 0.06
+
+@def subkick osc:sine pitch:E1 penv:+26/38 env:0.002/0.3/0/0.06 filt:lp cut:0.9 drive:2.8 rumble:0.75 vol:0.68 rev:0 trig
+@def clang   osc:metal+noise pitch:B3 burst:2/14 env:0.001/0.18/0/0.08 filt:bp cut:0.55 res:2.4 drive:1.5 pan:-0.2 vol:0.42 rev:0.65
+@def hat     osc:noise+metal pitch:E5 env:0.001/0.05/0/0.02 filt:hp cut:0.84 res:0.9 pan:0.28 vol:0.28 rev:0.1
+@def koto    poly osc:pluck:0.994 strum:22 env:0.001/0.45/0.15/0.35 filt:lp cut:0.78 res:1.0 pan:-0.15 vol:0.42 rev:0.55 del:0.55 duck:0.3
+@def choir   poly osc:supersaw:5 detune:14 env:0.25/0.4/0.85/0.5 filt:formant:a cut:0.48 vol:0.32 rev:0.85 duck:0.45
+@def acid    mono glide:42 osc:saw+sqr env:0.004/0.2/0.8/0.06 filt:lp cut:0.32 res:7.2 fenv:0.42/110 drive:3.0 lfo:0.45/0.55/pan vol:0.36 del:0.65 rev:0.3 duck:0.45
+@def glass   poly osc:fm:2.76:3.2 env:0.003/0.65/0.05/0.45 filt:lp cut:0.85 lfo:5.2/0.08/pitch pan:0.35 vol:0.24 rev:0.75 del:0.65
+
+# === MOVEMENT 1: KOTO & FORMANT CHOIR (Bars 1-4) ===
+# Bar 1
+choir: Em9 - - - - - - - - - - - - - - - [cut:0.3->0.48]
+koto:  E4 . B4 . F4 . E4 . G4 . B4 . E5 - . .
+glass: . . . . . . . . B5 - . . . . . .
+
+---
+# Bar 2 — Morph choir vowel live from 'a' -> 'o'!
+@def choir filt:formant:o
+choir: Fmaj7 - - - - - - - - - - - - - - - [cut:0.48->0.6]
+koto:  F4 . C5 . A4 . F4 . E4 . B4 . F5 - . .
+glass: . . . . C6 - . . . . . . B5 - . .
+
+---
+# Bar 3 — Subkick & creeping acid enter under the koto
+@def choir filt:formant:a
+subkick: x...x...x...x... [vol:0.55]
+hat:     ..o...o...o...O. [vol:0.22]
+choir:   Em9 - - - - - - - - - - - - - - - [cut:0.45->0.62]
+koto:    E4 . B4 . F4 . G4 . B4 . F5 . E5 . B4 .
+acid:    E1 . E1 . F1 . E1 . E2~ . E1 . B1 . F1 . [cut:0.2->0.36 res:5.5->6.8]
+
+---
+# Bar 4 — Clang slams in, vowel shifts to 'u'
+@def choir filt:formant:u
+subkick: x...x...x...x.x. [vol:0.65]
+clang:   ....x.......x...
+hat:     o.o.o.O.o.o.o.O.
+choir:   Fmaj7 - - - - - - - B7 - - - - - - - [cut:0.5->0.7]
+koto:    F4 . A4 . C5 . E5 . B4 . F#4 . B4 . D#5 .
+acid:    E1 . E2!~ E3 . F2! E2 . B1~ B2! . F2! E2 . B1 . [cut:0.36->0.56 res:6.8->8.0]
+
+---
+# === MOVEMENT 2: HEAVY ACID + KOTO FUSION (Bars 5-12) ===
+# Bar 5
+@def choir filt:formant:a
+subkick: x...x...x...x...
+clang:   ....x.......x...
+hat:     x.O.x.O.x.O.x.O.
+koto:    Em - . . B4 . F4 . E4 . G4 . B4 . E5 .
+acid:    E1! . E2~ E3! F1 . E2! . E1 . B2!~ C3 . F2! E1 . [cut:0.52->0.68 res:7.8 drive:3.4]
+glass:   . . B5 . . . . F6 . . . . E6 . . .
+
+---
+# Bar 6
+subkick: x...x...x...x..g
+clang:   ....x.......x..g
+hat:     x.O.x.O.x.O.x.O.
+koto:    Fmaj7 - . . C5 . A4 . F4 . E4 . B4 . F5 .
+acid:    E1 . E2! . F2~ E2 . B1! E1~ E2! . F2! E3! . B1 . [cut:0.68->0.58 res:8.0 drive:3.4]
+glass:   . . . C6 . . . . B5 . . . . G5 . .
+
+---
+# Bar 7
+@def choir filt:formant:e
+subkick: x...x...x...x...
+clang:   ....x.......x...
+hat:     x.O.x.O.x.O.x.O.
+choir:   Em9 - - - - - - - Fmaj7 - - - - - - - [cut:0.55->0.72]
+koto:    E4 . B4 . E5 . F5 . E5 . B4 . F4 . E4 .
+acid:    E1! . E2~ E3! F1 . E2! . B1~ B2! . C3! F2 . E2 . [cut:0.58->0.78 res:8.0->8.8 drive:3.6]
+
+---
+# Bar 8 — Bitcrushed glitch turn on the koto!
+subkick: x...x...x..xx...
+clang:   ....x.......x.xx
+hat:     x.O.x.O.x.O.O.O.
+koto:    F5 . E5 . C5 . B4 . F4 . E4 . B3 . E4 . [crush:5 cut:0.85]
+acid:    E1 . E3!~ E2 F2!~ B2 . E2! E3!~ F3! . E3 B2! . F2 E2 [cut:0.78->0.92 res:8.8->9.4 drive:4.0]
+glass:   B5 . . . F6 . . . E6 . . . . . . .
+
+---
+# === MOVEMENT 3: FORMANT VORTEX BREAKDOWN (Bars 9-12) ===
+# Bar 9 — Drums drop out, koto + morphing choir + glass bells
+@def choir filt:formant:o
+choir: Em9 - - - - - - - - - - - - - - - [cut:0.35->0.6]
+koto:  Em9 - - - . . B4 . F5 - . . E5 - . . [cut:0.85 rev:0.75 del:0.7]
+glass: E6 - . . . . B5 - . . . . F5 - . .
+
+---
+# Bar 10
+@def choir filt:formant:i
+choir: Fmaj7 - - - - - - - B7 - - - - - - - [cut:0.6->0.82]
+koto:  Fmaj7 - - - . . C5 . B4 - . . F#4 - . . [cut:0.85 rev:0.75 del:0.7]
+acid:  E2! . . F2~ . . B2! . . E3~ . . F3! . . . [cut:0.45->0.78 res:8.2->9.2 drive:3.4 del:0.85]
+
+---
+# Bar 11 — Screaming build!
+@def choir filt:formant:a
+subkick: x...x...x.x.x.x. [vol:0.7]
+clang:   ....x...x.x.x.x.
+hat:     x.x.x.x.x.x.x.x.
+choir:   Em9 - - - - - - - B7 - - - - - - - [cut:0.65->0.92]
+acid:    E2! E3~ F3! E2 B2! E3~ F3! E2 E3! E4~ F3! E3 B2! C3~ F3! E3 [cut:0.72->0.96 res:9.0->9.8 drive:4.2]
+
+---
+# Bar 12 — Overload into finale
+subkick: x.x.x.x.x.x..... [vol:0.75]
+clang:   x.x.x.x.xxxxxxxx [vol:0.5]
+acid:    E3!~ E4! F4! E4! E3!~ E4! F4! E4! E4! . . . . . . . [cut:0.96->1.0 res:9.8 drive:4.6 del:0.85]
+
+---
+# === MOVEMENT 4: FULL CHIMERA FINALE (Bars 13-16) ===
+# Bar 13
+@def choir filt:formant:a
+subkick: x...x...x...x... [drive:3.5 vol:0.75]
+clang:   ....x.......x...
+hat:     x.O.x.O.x.O.x.O.
+choir:   Em9 - - - - - - - Fmaj7 - - - - - - - [cut:0.78]
+koto:    E4 . B4 . E5 . F5 . E5 . B4 . F4 . E4 . [cut:0.9]
+acid:    E1! . E3!~ E2 F2! . E1!~ E2! B2! . F2!~ E2 . E3! F3! . [cut:0.82->0.94 res:9.0 drive:4.2]
+glass:   E6 . . . . F6 . . . . B5 . . . . E6
+
+---
+# Bar 14
+@def choir filt:formant:o
+subkick: x...x...x...x..g [drive:3.5 vol:0.75]
+clang:   ....x.......x..g
+hat:     x.O.x.O.x.O.x.O.
+choir:   Fmaj7 - - - - - - - B7 - - - - - - - [cut:0.8->0.65]
+koto:    F4 . C5 . F5 . E5 . B4 . F#4 . B4 . E5 . [cut:0.88]
+acid:    E2!~ E3! . F3! E4!~ E3! . B2! F2!~ E2! . B1! E2!~ F2! . E2! [cut:0.92->0.7 res:9.0->7.8 drive:3.8]
+glass:   . . C6 . . . . B5 . . . . F#5 . . .
+
+---
+# Bar 15 — Wind down into koto & choir
+@def choir filt:formant:u
+subkick: x.......x....... [vol:0.55]
+hat:     ..o...o...o...o. [vol:0.2]
+choir:   Em9 - - - - - - - - - - - - - - - [cut:0.55->0.28]
+koto:    Em9 - - - . . B4 . F4 - . . E4 - . . [cut:0.7->0.4]
+acid:    E1 . E1 . F1 . E1 . E2~ . . . . . . . [cut:0.5->0.22 res:6.5->4.5 drive:2.2]
+glass:   B5 - . . . . . . E5 - . . . . . .
+
+---
+# Bar 16 — Resolve
+subkick: x............... [vol:0.5]
+choir:   Em9 - - - - - - - - - - - - - - - [cut:0.28->0.14 rev:0.95]
+koto:    Em9 - - - - - - - - - - - - - - - [cut:0.45->0.2 rev:0.85]
+glass:   E6 - - - . . . . . . . . . . . . [rev:0.9 del:0.85]
